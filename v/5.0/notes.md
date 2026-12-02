@@ -52,6 +52,15 @@ Datenbank bereinigen löscht auch Belege.
 
 ## Kleinere Korrekturen, Erweiterungen oder Modifikationen
 
+### Tastaturbedienung und Löschen
+
+* Entf zum Löschen eines Tabelleneintrags funktioniert nur noch, wenn die Tabelle den Fokus hat.
+* Alt + Enter öffnet das Kontextmenü des ausgewählten Tabelleneintrags, wenn die Tabelle den Fokus hat.
+* Ctrl + Alt + M, Ctrl + Alt + B und Ctrl + Alt + A öffnen die Mitglieder-, Buchungs- bzw. Abrechnungslaufliste, wählen den Navigationseintrag aus und fokussieren die Haupttabelle.
+* Im Bestätigungsdialog beim Löschen ist „Abbrechen“ statt „Ja“ standardmäßig ausgewählt.
+
+Weitere Informationen: [Tastaturkürzel](allgemeines.md#tastaturkürzel-shortcuts).
+
 ### Weitere PDF Export Optionen
 
 Im Export Dialog für PDF Reports gibt es einen neuen Reiter "Optionen". Er wird nur angezeigt wenn auch eine Option für den Report vorhanden ist.
@@ -100,4 +109,3 @@ Folgendes wurde geändert:
 * Die MandatId wird auf gültige Zeichen überprüft (es können nur gültige Zeichen eingegeben werden)
 * Überweisungen werden jetzt als bankseitige Sammelüberweisung mit Ausführungsdatum übergeben
 * Eine Rechnung kann über einen neuen Button direkt angezeigt werden
-

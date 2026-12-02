@@ -129,8 +129,9 @@ Buttons:
 
 ## Tastaturkürzel (Shortcuts)
 
-Einige Buttons sind mit Tastaturkürzel hinterlegt. Dies sind:
-* Löschen: Entf
+Einige Funktionen sind mit Tastaturkürzeln hinterlegt:
+* Löschen eines ausgewählten Tabelleneintrags: Entf (nur wenn die Tabelle den Fokus hat und das Kontextmenü Löschen anbietet)
+* Kontextmenü des ausgewählten Tabelleneintrags öffnen: Alt + Enter (nur wenn die Tabelle den Fokus hat und ein Kontextmenü vorhanden ist)
 * Speichern: Ctrl + S
 * Speichern und Neu: Ctrl + Alt + S
 * Vor: Ctrl + Pfeil-Rechts
@@ -142,4 +143,10 @@ Einige Buttons sind mit Tastaturkürzel hinterlegt. Dies sind:
 * Neues Mitglied: Alt + M
 * Neue Buchung: Alt + B
 * Neuer Abrechnungslauf: Alt + A
+* Mitgliederliste öffnen: Ctrl + Alt + M
+* Buchungsliste öffnen: Ctrl + Alt + B
+* Abrechnungslaufliste öffnen: Ctrl + Alt + A
 
+Die Kürzel zum Öffnen der Listen sind global verfügbar. Sie wählen den zugehörigen Eintrag in der Navigation aus und setzen den Fokus auf die Haupttabelle. Die Kürzel Alt + M, Alt + B und Alt + A legen weiterhin neue Einträge an.
+
+Im Bestätigungsdialog beim Löschen ist „Abbrechen“ standardmäßig ausgewählt.
