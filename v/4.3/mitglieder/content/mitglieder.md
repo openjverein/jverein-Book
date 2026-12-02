@@ -56,6 +56,7 @@ Mit dem Button "Export" lassen sich Mitglieder Auswertungen als CSV bzw. PDF Dat
 * Adressliste PDF
 * Alterjubilare CSV
 * Alterjubilare PDF
+* Geburtstagsliste PDF
 * Jahrgangsstatistik CSV
 * Jahrgangsstatistik PDF
 * Mitgliederliste CSV
@@ -67,6 +68,14 @@ Mit dem Button "Export" lassen sich Mitglieder Auswertungen als CSV bzw. PDF Dat
 PS: Diese Reports waren in früheren Versionen unter dem globalen Eintrag "Auswertungen" zu finden.
 
 In 3.1.0 wurde in der Tabelle eine weitere Spalte "Status" eingeführt. Sie liefert das Ergebnis der Checks die auch beim Speichern eines Mitglieds ausgeführt werden. Es kann nützlich sein diese Spalte für einen Check zu aktivieren, weil z.B. weitere Checks implementiert wurden. Z.B. wurde in 3.0.0 ein genauerer Check der Kontodaten eingeführt. Wenn alles OK ist kann man sie wieder entfernen.
+
+### Geburtstagsliste
+
+Über **Mitglieder → Mitglieder → Export → Geburtstagsliste PDF** kann eine Geburtstagsliste der aktuell gefilterten Mitglieder erstellt werden. Im Dialog für die Auswertungsparameter wird das Jahr ausgewählt; ein zuvor gespeichertes Jahr wird wiederverwendet, andernfalls wird das aktuelle Jahr vorgeschlagen.
+
+Die Liste enthält alle Monate von Januar bis Dezember. Die Geburtstage sind innerhalb jedes Monats nach Tag sortiert und in drei Spalten von oben nach unten und anschließend von links nach rechts angeordnet. Jeder Eintrag enthält Geburtsdatum, Namen und das Alter, das das Mitglied im ausgewählten Jahr erreicht.
+
+Mitglieder ohne Geburtsdatum erscheinen nicht in der Liste; falls vorhanden, wird ihre Anzahl am Ende angegeben. Titel, Untertitel und Dateiname können unter [Administration → Einstellungen → Vorlagen](../../administration/einstellungen/vorlagen.md) angepasst werden. Im PDF-Exportdialog lassen sich unter anderem die Schriftarten festlegen.
 
 ### Filterung nach Eigenschaften
 
