@@ -947,6 +947,7 @@
     * [Mittelverwendungsaldo](v/5.0/buchf/mittelverwendungsaldo.md)
     * [Anlagenverzeichnis](v/5.0/buchf/anlagenverzeichnis.md)
     * [Jahresabschlüsse](v/5.0/buchf/jahresabschluss.md)
+    * [Jahresvergleich](v/5.0/buchf/jahresvergleich.md)
     * [Wirtschaftsplanung](v/5.0/buchf/wirtschaftsplanung.md)
   * [Abrechnung](v/5.0/abrech/README.md)
     * [Abrechnung](v/5.0/abrech/abrechnung.md)
